@@ -1,0 +1,19 @@
+{
+  "name": "esperia",
+  "description": "Esperia Quantum's shared Claude Code plugins",
+  "owner": {
+    "name": "Esperia Quantum"
+  },
+  "plugins": [
+    {
+      "name": "esperia-skills",
+      "source": "./plugins/esperia-skills",
+      "description": "Shared skills for the Esperia development team"
+    },
+    {
+      "name": "esperia-skills2",
+      "source": "./plugins/plugin2",
+      "description": "Plugin contains AI Skills designed for Esperia UI/UX Team"
+    }
+  ]
+}
