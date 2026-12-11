@@ -75,10 +75,12 @@ Something went wrong? See [Troubleshooting](#troubleshooting). Want the full exp
 
 ## What's inside
 
-| Plugin | Team | Skills | Status |
-|---|---|---|---|
-| `esperia-skills` | Development | `pr-description`, `project-summary` | Ready |
-| `esperia-skills2` | UI/UX | Placeholders only | In progress |
+| Plugin | Team | Skills | Status | Install command |
+|---|---|---|---|---|
+| `esperia-skills` | Development | `pr-description`, `project-summary` | Ready | `/plugin install esperia-skills@esperia` |
+| `esperia-skills2` | UI/UX | Placeholders only | In progress | `/plugin install esperia-skills2@esperia` |
+
+Run the install command inside Claude Code after [adding the marketplace](#step-3-add-the-esperia-marketplace), then run `/reload-plugins`.
 
 **`esperia-skills` (Development team)**
 
